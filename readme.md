@@ -1,15 +1,21 @@
-# henryheffernan.com
+# Vinith Prabhu | Portfolio 04
 
-This is one of two repositories created for my portfolio website <a href="https://henryheffernan.com/"><samp>henryheffernan.com</samp></a>. If you are looking for the 2D OS repository you can find it <a href="https://github.com/henryjeff/portfolio-inner-site"><samp>here</samp></a>! Thanks for taking the time to check this out. If you have any questions of comments, feel free to shoot me an email at <samp><a href="mailto:henryheffernan@gmail.com">henryheffernan@gmail.com</a></samp> or you can DM me on twitter <a href="https://twitter.com/henryheffernan"><samp>@henryheffernan</samp></a>.
+An interactive 3D desk portfolio for [Vinith Prabhu](https://vinithprabhu.in), Cybersecurity Engineer. Live at [04.vinithprabhu.in](https://04.vinithprabhu.in).
 
-<br>
+Explore the desk, sit down at the PC and open its apps to see my work, projects and contact details. Questions or want to work together? Email me at [hello@vinithprabhu.in](mailto:hello@vinithprabhu.in), or find me on [GitHub](https://github.com/Vinithprabhu-Dev) and [LinkedIn](https://www.linkedin.com/in/vinith-prabhu/).
 
-To setup a dev environment:
+## Credit
+
+Based on the MIT-licensed portfolio template by [Henry Heffernan](https://github.com/henryjeff) (see [LICENSE.md](LICENSE.md)).
+
+## Setup
 
 ```bash
 # Clone the repository
+git clone https://github.com/Vinithprabhu-Dev/portfolio-04.git
+cd portfolio-04
 
-# Install dependencies 
+# Install dependencies
 npm i
 
 # Run the local dev server
@@ -19,8 +25,6 @@ npm run dev
 To serve a production build:
 
 ```bash
-# Install dependencies if not already done - 'npi i'
-
 # Build for production
 npm run build
 
